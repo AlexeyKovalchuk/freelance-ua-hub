@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fdfdfd;
+  color: #333;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #222;
+  color: #fff;
+}
+header .logo {
+  font-weight: bold;
+}
+nav a {
+  margin-left: 15px;
+  color: #fff;
+  text-decoration: none;
+}
+nav a.btn {
+  background: #ff6600;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+  background: #eee;
+}
+.hero .btn.big {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #ff6600;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.benefits .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.order {
+  border: 1px solid #ddd;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 5px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+  margin-top: 30px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+form input, form select, form button {
+  padding: 10px;
+  font-size: 1em;
+}
+form button {
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
